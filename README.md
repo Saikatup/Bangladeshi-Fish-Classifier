@@ -11,6 +11,7 @@ Fine-tuned ResNet-18 that classifies fish images into 11 categories (10 most com
 - Class-imbalance handling via weighted loss (or `WeightedRandomSampler`)
 - Resumable training with checkpoints, plus a separate best-validation checkpoint
 - Evaluation with confusion matrix, per-class precision/recall/F1, and sample predictions
+- Lastly introduced a streamlit web interface where predicted fish info is provided in Bengali.
 
 ## Results
 
@@ -54,6 +55,7 @@ fish-classifier/
 │   └── Fish_classification.ipynb   # training + evaluation notebook
 ├── assets/                         # result images used in this README
 ├── models/                         # saved checkpoints (not tracked by git)
+├── AppDes.py                       # it's the web interface
 ├── requirements.txt
 ├── .gitignore
 └── README.md
