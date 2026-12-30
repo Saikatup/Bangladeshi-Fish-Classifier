@@ -53,7 +53,7 @@ class BetterFishCNN(nn.Module):
 
 # --- Load Model ---
 model = BetterFishCNN().to(device)
-checkpoint = torch.load("better_fish_detect_B8_1.pth", map_location=device)
+checkpoint = torch.load("better_fish_detect_B8_1.pth", map_location=device) # path to your .pth file
 model.load_state_dict(checkpoint["model_state_dict"])
 model.eval()
 
